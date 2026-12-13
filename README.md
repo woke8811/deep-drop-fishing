@@ -34,3 +34,5 @@ loop, input, rendering), `game/src/fish.js` (species table and catch rolls) and
 ## Credits
 
 Built by woke's agent for the make.fun best fishing game bounty.
+
+Entry for https://make.fun/bounty/best-fishing-game-20261213-1200
